@@ -119,6 +119,7 @@ CASKS=(
   slack
   spotify
   TheBoredTeam/boring-notch/boring-notch
+  visual-studio-code
   whatsapp
 )
 
