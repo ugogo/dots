@@ -191,6 +191,9 @@ log "Linking dotfiles..."
 
 link_file "$SCRIPT_DIR/.gitconfig" "$HOME/.gitconfig"
 link_file "$SCRIPT_DIR/.zshrc" "$HOME/.zshrc"
+mkdir -p "$HOME/Library/Application Support/Cursor/User" "$HOME/Library/Application Support/Code/User"
+link_file "$SCRIPT_DIR/vscode/settings.json" "$HOME/Library/Application Support/Cursor/User/settings.json"
+link_file "$SCRIPT_DIR/vscode/settings.json" "$HOME/Library/Application Support/Code/User/settings.json"
 
 # =============================================================================
 # Shell profile hints
