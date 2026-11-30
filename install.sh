@@ -111,7 +111,6 @@ CASKS=(
   flux
   font-fira-code
   ghostty
-  jordanbaird-ice
   linear-linear
   notion-calendar
   raycast
