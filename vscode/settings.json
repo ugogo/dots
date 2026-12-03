@@ -40,4 +40,6 @@
   "prisma.hidePrisma6Prompts": true,
   "git.enableSmartCommit": true,
   "diffEditor.renderSideBySide": false,
+  "editor.minimap.enabled": false,
+  "workbench.startupEditor": "none",
 }
