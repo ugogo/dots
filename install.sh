@@ -80,6 +80,7 @@ FORMULAE=(
   fnm
   neonctl
   gh
+  mole
   pure
   thaw
   wget
