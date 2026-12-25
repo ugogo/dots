@@ -30,7 +30,8 @@ setopt HIST_IGNORE_SPACE
 # Prompt — Pure (https://github.com/sindresorhus/pure)
 # =============================================================================
 # Installed via: brew install pure. Ensures prompt is found when not using Homebrew zsh.
-fpath+=("$(brew --prefix)/share/zsh/site-functions")
+# ${commands[brew]:h:h} is `brew --prefix`, without starting brew (about 80 ms each time).
+fpath+=("${commands[brew]:h:h}/share/zsh/site-functions")
 autoload -U promptinit
 promptinit
 PURE_PROMPT_SYMBOL='$'
@@ -42,7 +43,7 @@ prompt pure
 # Autojump — j <part-of-path> to jump to a frequently used directory
 # =============================================================================
 # Requires: brew install autojump. Then use: j kings, j doc, etc.
-_autojump_script="$(brew --prefix autojump 2>/dev/null)/share/autojump/autojump.zsh"
+_autojump_script="${commands[brew]:h:h}/opt/autojump/share/autojump/autojump.zsh"
 [[ -s "$_autojump_script" ]] && source "$_autojump_script"
 unset _autojump_script
 
